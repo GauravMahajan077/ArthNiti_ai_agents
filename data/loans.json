@@ -1,0 +1,212 @@
+[
+    {
+        "loan_id": "f5f6b44e-ad9b-4915-a748-1cbe17baf2af",
+        "loan_name": "Micro-Utility Loan",
+        "max_amount": 5000,
+        "min_mts_score": 550,
+        "risk_level": "Low",
+        "target_user_profile": "Low Stability",
+        "description": "Small, short-term loan for immediate utility or mobile bill payments. Focuses on building initial credit history.",
+        "interest_rate_annual": 28.0,
+        "duration_months": 3,
+        "max_emi_monthly": 1745.04,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.35,
+            "repayment_frequency": "Monthly",
+            "prepayment_penalty": "Low (1%)"
+        },
+        "min_monthly_income_for_max_loan": 4985.83,
+        "lender_type": "MFI",
+        "lender_name": "Gramin Shakti MFI",
+        "lender_specific_constraint": "None (Accepts Self-Employed/Daily Wage)."
+    },
+    {
+        "loan_id": "f782107f-d70e-4f97-ab32-690750f897b6",
+        "loan_name": "Essential Needs Loan",
+        "max_amount": 10000,
+        "min_mts_score": 600,
+        "risk_level": "Medium-Low",
+        "target_user_profile": "Low Stability",
+        "description": "Loan for essential household expenses, medical needs, or minor repairs. Requires demonstrated payment consistency.",
+        "interest_rate_annual": 25.0,
+        "duration_months": 6,
+        "max_emi_monthly": 1790.28,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.3,
+            "repayment_frequency": "Monthly",
+            "prepayment_penalty": "Low (2%)"
+        },
+        "min_monthly_income_for_max_loan": 5967.6,
+        "lender_type": "MFI",
+        "lender_name": "Gramin Shakti MFI",
+        "lender_specific_constraint": "None (Accepts Self-Employed/Daily Wage)."
+    },
+    {
+        "loan_id": "7e0fd074-6d8f-4d65-b4e1-c8373027c7aa",
+        "loan_name": "Skill Development Loan",
+        "max_amount": 15000,
+        "min_mts_score": 650,
+        "risk_level": "Medium",
+        "target_user_profile": "Medium Stability",
+        "description": "Loan to invest in a new skill, training course, or small equipment to boost income potential.",
+        "interest_rate_annual": 22.0,
+        "duration_months": 12,
+        "max_emi_monthly": 1403.92,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.25,
+            "repayment_frequency": "Bi-Weekly",
+            "prepayment_penalty": "Medium (3%)"
+        },
+        "min_monthly_income_for_max_loan": 5615.68,
+        "lender_type": "MFI",
+        "lender_name": "Jeevan Microfinance",
+        "lender_specific_constraint": "None (Accepts Self-Employed/Daily Wage)."
+    },
+    {
+        "loan_id": "83e8791a-34ca-489d-af4c-730d1250632b",
+        "loan_name": "Working Capital Boost",
+        "max_amount": 25000,
+        "min_mts_score": 700,
+        "risk_level": "Medium",
+        "target_user_profile": "Medium Stability",
+        "description": "A revolving credit line for small business owners (self-employed) to manage inventory or seasonal cash flow gaps.",
+        "interest_rate_annual": 20.0,
+        "duration_months": 6,
+        "max_emi_monthly": 4413.07,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.25,
+            "repayment_frequency": "Bi-Weekly",
+            "prepayment_penalty": "Medium (3%)"
+        },
+        "min_monthly_income_for_max_loan": 17652.28,
+        "lender_type": "NBFC",
+        "lender_name": "Kuber Capital",
+        "lender_specific_constraint": "None (Accepts Self-Employed/Daily Wage)."
+    },
+    {
+        "loan_id": "607a51f0-ff94-40e7-9b22-7ad85ba7a067",
+        "loan_name": "Home Improvement Micro-Loan",
+        "max_amount": 35000,
+        "min_mts_score": 750,
+        "risk_level": "Medium-High",
+        "target_user_profile": "Medium Stability",
+        "description": "Loan for significant home repairs or upgrades that improve living conditions or property value.",
+        "interest_rate_annual": 18.0,
+        "duration_months": 12,
+        "max_emi_monthly": 3208.8,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.2,
+            "repayment_frequency": "Weekly",
+            "prepayment_penalty": "Medium (4%)"
+        },
+        "min_monthly_income_for_max_loan": 16044.0,
+        "lender_type": "NBFC",
+        "lender_name": "Pragati FinServ",
+        "lender_specific_constraint": "None (Accepts Self-Employed/Daily Wage)."
+    },
+    {
+        "loan_id": "e4d878ef-07f5-4d18-a4cf-d91e3de8c821",
+        "loan_name": "Prime Personal Loan",
+        "max_amount": 50000,
+        "min_mts_score": 800,
+        "risk_level": "Low",
+        "target_user_profile": "High Stability",
+        "description": "Standard personal loan with competitive rates for high-stability users with proven financial discipline.",
+        "interest_rate_annual": 15.0,
+        "duration_months": 18,
+        "max_emi_monthly": 3119.24,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.35,
+            "repayment_frequency": "Monthly",
+            "prepayment_penalty": "Low (1%)"
+        },
+        "min_monthly_income_for_max_loan": 8912.11,
+        "lender_type": "Bank",
+        "lender_name": "Vikas Bank",
+        "lender_specific_constraint": "Applicant must be Salaried/High Stability Profile."
+    },
+    {
+        "loan_id": "0fe23bb8-9fe5-490e-965e-b24dc946f752",
+        "loan_name": "Education Fee Loan",
+        "max_amount": 75000,
+        "min_mts_score": 850,
+        "risk_level": "Low",
+        "target_user_profile": "High Stability",
+        "description": "Loan specifically for school or college fees, reflecting the user's long-term investment in their family's future.",
+        "interest_rate_annual": 14.0,
+        "duration_months": 24,
+        "max_emi_monthly": 3600.97,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.35,
+            "repayment_frequency": "Monthly",
+            "prepayment_penalty": "Low (1%)"
+        },
+        "min_monthly_income_for_max_loan": 10288.49,
+        "lender_type": "Bank",
+        "lender_name": "Bharat Bank",
+        "lender_specific_constraint": "Applicant must be Salaried/High Stability Profile."
+    },
+    {
+        "loan_id": "3cf60884-4c36-4a4c-8270-b74991843eaf",
+        "loan_name": "Emergency Medical Loan",
+        "max_amount": 40000,
+        "min_mts_score": 600,
+        "risk_level": "Medium",
+        "target_user_profile": "All",
+        "description": "A flexible loan for unexpected medical emergencies. Agent prioritizes speed and ethical repayment monitoring.",
+        "interest_rate_annual": 24.0,
+        "duration_months": 6,
+        "max_emi_monthly": 7141.03,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.25,
+            "repayment_frequency": "Bi-Weekly",
+            "prepayment_penalty": "Medium (3%)"
+        },
+        "min_monthly_income_for_max_loan": 28564.12,
+        "lender_type": "NBFC",
+        "lender_name": "Pragati FinServ",
+        "lender_specific_constraint": "None (Accepts Self-Employed/Daily Wage)."
+    },
+    {
+        "loan_id": "2265a5db-15d9-45f9-9506-0277deb6efd1",
+        "loan_name": "First-Time Borrower Boost",
+        "max_amount": 3000,
+        "min_mts_score": 500,
+        "risk_level": "High",
+        "target_user_profile": "Low Stability",
+        "description": "A very small, introductory loan to establish a credit relationship and prove repayment capability.",
+        "interest_rate_annual": 30.0,
+        "duration_months": 3,
+        "max_emi_monthly": 1050.41,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.15,
+            "repayment_frequency": "Weekly",
+            "prepayment_penalty": "High (5%)"
+        },
+        "min_monthly_income_for_max_loan": 7002.73,
+        "lender_type": "MFI",
+        "lender_name": "Gramin Shakti MFI",
+        "lender_specific_constraint": "None (Accepts Self-Employed/Daily Wage)."
+    },
+    {
+        "loan_id": "b2ed061d-9c36-4a75-8cd1-d0ad874e1e8c",
+        "loan_name": "Asset Purchase Loan",
+        "max_amount": 100000,
+        "min_mts_score": 900,
+        "risk_level": "Very Low",
+        "target_user_profile": "High Stability",
+        "description": "Loan for purchasing a productive asset (e.g., two-wheeler, sewing machine) that can generate income.",
+        "interest_rate_annual": 12.0,
+        "duration_months": 24,
+        "max_emi_monthly": 4707.35,
+        "repayment_constraints": {
+            "max_emi_to_income_ratio": 0.4,
+            "repayment_frequency": "Monthly",
+            "prepayment_penalty": "None"
+        },
+        "min_monthly_income_for_max_loan": 11768.38,
+        "lender_type": "Bank",
+        "lender_name": "Vikas Bank",
+        "lender_specific_constraint": "Applicant must be Salaried/High Stability Profile."
+    }
+]

@@ -1,0 +1,642 @@
+<!-- ui/index.html -->
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>ArthNiti — Secure Financial Analysis</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <style>
+    body { font-family: Inter, system-ui, sans-serif; margin: 18px; max-width: 900px; background-color: #f8f9fa; }
+    input, button, select { padding: 10px 12px; font-size: 14px; margin: 5px; border: 1px solid #ddd; border-radius: 4px; }
+    .row { margin-bottom: 15px; }
+    pre { background:#f4f4f6; padding:12px; border-radius:6px; overflow:auto; }
+    .status { margin-top:8px; font-weight:600; }
+    .agent-section { border: 1px solid #ddd; border-radius: 8px; padding: 20px; margin: 15px 0; background: white; box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    .agent-section h3 { margin-top: 0; color: #333; }
+    .hidden { display: none; }
+    .result-box { background: #e8f4fd; border-left: 4px solid #2196F3; padding: 15px; margin: 15px 0; border-radius: 0 4px 4px 0; }
+    button:disabled { opacity: 0.6; cursor: not-allowed; }
+    .login-form { max-width: 400px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+    .form-group { margin-bottom: 15px; }
+    .form-group label { display: block; margin-bottom: 5px; font-weight: 500; }
+    .form-group input { width: 100%; box-sizing: border-box; }
+    .user-info { background: #e3f2fd; padding: 15px; border-radius: 4px; margin-bottom: 20px; }
+    .logout-btn { background: #f44336; color: white; float: right; }
+    .score-highlight { font-size: 1.8em; font-weight: bold; }
+    .high-score { color: #4CAF50; }
+    .medium-score { color: #FF9800; }
+    .low-score { color: #F44336; }
+  </style>
+</head>
+<body>
+  <h2>ArthNiti — Secure Financial Analysis</h2>
+  <p>Comprehensive financial assessment powered by MTS (Meaningful Transaction Score)</p>
+
+  <!-- Login Form -->
+  <div id="loginSection" class="login-form">
+    <h3>User Authentication</h3>
+    <div class="form-group">
+      <label for="aadhaar">Aadhaar Number:</label>
+      <input id="aadhaar" type="text" placeholder="Enter 12-digit Aadhaar number" maxlength="12">
+    </div>
+    <div class="form-group">
+      <label for="pan">PAN Number:</label>
+      <input id="pan" type="text" placeholder="Enter 10-character PAN number" maxlength="10">
+    </div>
+    <div class="form-group">
+      <label for="password">Password:</label>
+      <input id="password" type="password" placeholder="Enter your password">
+    </div>
+    <div class="row">
+      <button id="loginBtn">Login</button>
+    </div>
+    <div id="loginStatus" class="status">Please login to access your financial analysis</div>
+  </div>
+
+  <!-- Main App (Hidden until login) -->
+  <div id="appSection" class="hidden">
+    <!-- User Info -->
+    <div class="user-info">
+      <h3>Welcome, <span id="userName"></span></h3>
+      <p>Email: <span id="userEmail"></span> | Phone: <span id="userPhone"></span></p>
+      <button id="logoutBtn" class="logout-btn">Logout</button>
+    </div>
+
+    <div id="controls" class="row">
+      <label>API base: <input id="apiBase" value="http://127.0.0.1:8000" style="width:300px;"></label>
+    </div>
+
+    <div id="status" class="status">Select analysis to begin</div>
+
+    <!-- MTS Score Section -->
+    <div class="agent-section">
+      <h3>1. Meaningful Transaction Score (MTS)</h3>
+      <p>Primary financial health indicator based on your transaction patterns</p>
+      <button id="mtsBtn">Calculate MTS Score</button>
+      <div id="mtsResult" class="result-box hidden">
+        <h4>MTS Score Result:</h4>
+        <div id="mtsContent"></div>
+      </div>
+    </div>
+
+    <!-- Credit Score Section -->
+    <div class="agent-section">
+      <h3>2. Credit Score Analysis</h3>
+      <p>Traditional creditworthiness assessment (Secondary metric)</p>
+      <button id="creditScoreBtn" disabled>Calculate Credit Score</button>
+      <div id="creditScoreResult" class="result-box hidden">
+        <h4>Credit Score Result:</h4>
+        <div id="creditScoreContent"></div>
+      </div>
+    </div>
+
+    <!-- Risk Assessment Section -->
+    <div class="agent-section">
+      <h3>3. Risk Assessment</h3>
+      <p>Financial risk evaluation based on your MTS score</p>
+      <button id="riskBtn" disabled>Assess Risk</button>
+      <div id="riskResult" class="result-box hidden">
+        <h4>Risk Assessment Result:</h4>
+        <div id="riskContent"></div>
+      </div>
+    </div>
+
+    <!-- Loan Recommendation Section -->
+    <div class="agent-section">
+      <h3>4. Loan Recommendation</h3>
+      <p>Personalized loan offers based on your financial profile</p>
+      <button id="loanBtn" disabled>Get Loan Recommendation</button>
+      <div id="loanResult" class="result-box hidden">
+        <h4>Loan Recommendation Result:</h4>
+        <div id="loanContent"></div>
+      </div>
+    </div>
+
+    <!-- Notifications Section -->
+    <div class="agent-section">
+      <h3>5. Notifications & Reminders</h3>
+      <p>Your personalized financial alerts and reminders</p>
+      <button id="notificationsBtn" disabled>View Notifications</button>
+      <div id="notificationsResult" class="result-box hidden">
+        <h4>Your Notifications:</h4>
+        <div id="notificationsContent"></div>
+      </div>
+    </div>
+
+    <!-- Full Report Section -->
+    <div class="agent-section">
+      <h3>6. Complete Financial Report</h3>
+      <p>Comprehensive analysis of your financial health</p>
+      <button id="reportBtn" disabled>Generate Full Report</button>
+      <div id="reportResult" class="result-box hidden">
+        <h4>Full Report:</h4>
+        <div id="reportContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // State management
+    let currentUser = null;
+    let sessionToken = null;
+    
+    const statusEl = document.getElementById('status');
+    const loginStatusEl = document.getElementById('loginStatus');
+    const apiBaseInput = document.getElementById('apiBase');
+    
+    // Login elements
+    const loginSection = document.getElementById('loginSection');
+    const appSection = document.getElementById('appSection');
+    const aadhaarInput = document.getElementById('aadhaar');
+    const panInput = document.getElementById('pan');
+    const passwordInput = document.getElementById('password');
+    const loginBtn = document.getElementById('loginBtn');
+    
+    // App elements
+    const userNameEl = document.getElementById('userName');
+    const userEmailEl = document.getElementById('userEmail');
+    const userPhoneEl = document.getElementById('userPhone');
+    const logoutBtn = document.getElementById('logoutBtn');
+    
+    // Buttons
+    const mtsBtn = document.getElementById('mtsBtn');
+    const creditScoreBtn = document.getElementById('creditScoreBtn');
+    const riskBtn = document.getElementById('riskBtn');
+    const loanBtn = document.getElementById('loanBtn');
+    const notificationsBtn = document.getElementById('notificationsBtn');
+    const reportBtn = document.getElementById('reportBtn');
+    
+    // Result containers
+    const mtsResult = document.getElementById('mtsResult');
+    const mtsContent = document.getElementById('mtsContent');
+    const creditScoreResult = document.getElementById('creditScoreResult');
+    const creditScoreContent = document.getElementById('creditScoreContent');
+    const riskResult = document.getElementById('riskResult');
+    const riskContent = document.getElementById('riskContent');
+    const loanResult = document.getElementById('loanResult');
+    const loanContent = document.getElementById('loanContent');
+    const notificationsResult = document.getElementById('notificationsResult');
+    const notificationsContent = document.getElementById('notificationsContent');
+    const reportResult = document.getElementById('reportResult');
+    const reportContent = document.getElementById('reportContent');
+
+    async function postJSON(url, payload){
+      const res = await fetch(url, {
+        method: 'POST',
+        headers: {'Content-Type':'application/json'},
+        body: JSON.stringify(payload)
+      });
+      if (!res.ok) {
+        const error = await res.json();
+        throw new Error(error.detail || `HTTP ${res.status}`);
+      }
+      return res.json();
+    }
+
+    async function fetchReport(apiBase, userId){
+      const url = `${apiBase}/report/${encodeURIComponent(userId)}`;
+      const res = await fetch(url);
+      if (!res.ok) {
+        const error = await res.json();
+        throw new Error(error.detail || `HTTP ${res.status}`);
+      }
+      return res.json();
+    }
+
+    async function fetchNotifications(apiBase, userId){
+      const url = `${apiBase}/notifications/${encodeURIComponent(userId)}`;
+      const res = await fetch(url);
+      if (!res.ok) {
+        const error = await res.json();
+        throw new Error(error.detail || `HTTP ${res.status}`);
+      }
+      return res.json();
+    }
+
+    function updateStatus(message) {
+      statusEl.textContent = message;
+    }
+
+    function updateLoginStatus(message) {
+      loginStatusEl.textContent = message;
+    }
+
+    function showError(element, error) {
+      element.innerHTML = `<div style="color: red;">Error: ${error.message || error}</div>`;
+      element.classList.remove('hidden');
+    }
+
+    function getScoreColor(score, type = 'mts') {
+      if (type === 'mts') {
+        if (score >= 70) return 'high-score';
+        if (score >= 50) return 'medium-score';
+        return 'low-score';
+      } else { // credit score
+        if (score >= 700) return 'high-score';
+        if (score >= 600) return 'medium-score';
+        return 'low-score';
+      }
+    }
+
+    // Login Handler
+    loginBtn.addEventListener('click', async ()=>{
+      const aadhaar = aadhaarInput.value.trim();
+      const pan = panInput.value.trim().toUpperCase();
+      const password = passwordInput.value;
+
+      if(!aadhaar || !pan || !password){ 
+        updateLoginStatus('Please fill all fields');
+        return; 
+      }
+      
+      if(aadhaar.length !== 12){ 
+        updateLoginStatus('Aadhaar must be 12 digits');
+        return; 
+      }
+      
+      if(pan.length !== 10){ 
+        updateLoginStatus('PAN must be 10 characters');
+        return; 
+      }
+
+      updateLoginStatus('Authenticating...');
+      loginBtn.disabled = true;
+
+      try{
+        const result = await postJSON(`${apiBaseInput.value.trim()}/login`, { 
+          aadhaar_number: aadhaar,
+          pan_number: pan,
+          password: password
+        });
+        
+        if(result.authenticated) {
+          currentUser = result;
+          sessionToken = result.session_token;
+          
+          // Update UI
+          userNameEl.textContent = result.full_name;
+          userEmailEl.textContent = result.email;
+          userPhoneEl.textContent = result.phone;
+          
+          // Show app, hide login
+          loginSection.classList.add('hidden');
+          appSection.classList.remove('hidden');
+          
+          updateStatus('Welcome! Click "Calculate MTS Score" to begin your financial analysis.');
+        } else {
+          throw new Error('Authentication failed');
+        }
+      }catch(err){
+        updateLoginStatus('Login failed: ' + (err.message || err));
+        loginBtn.disabled = false;
+      }
+    });
+
+    // Logout Handler
+    logoutBtn.addEventListener('click', ()=>{
+      currentUser = null;
+      sessionToken = null;
+      
+      // Clear form
+      aadhaarInput.value = '';
+      panInput.value = '';
+      passwordInput.value = '';
+      
+      // Show login, hide app
+      appSection.classList.add('hidden');
+      loginSection.classList.remove('hidden');
+      
+      // Reset analysis
+      resetAnalysis();
+      updateLoginStatus('Please login to access your financial analysis');
+    });
+
+    // Reset all results
+    function resetAnalysis() {
+      // Hide all results
+      mtsResult.classList.add('hidden');
+      creditScoreResult.classList.add('hidden');
+      riskResult.classList.add('hidden');
+      loanResult.classList.add('hidden');
+      notificationsResult.classList.add('hidden');
+      reportResult.classList.add('hidden');
+      
+      // Disable dependent buttons
+      creditScoreBtn.disabled = true;
+      riskBtn.disabled = true;
+      loanBtn.disabled = true;
+      notificationsBtn.disabled = true;
+      reportBtn.disabled = true;
+      
+      // Enable first button
+      mtsBtn.disabled = false;
+    }
+
+    // MTS Score Button Handler
+    mtsBtn.addEventListener('click', async ()=>{
+      if(!currentUser){ 
+        updateStatus('Please login first');
+        return; 
+      }
+      
+      updateStatus('Calculating MTS score...');
+      mtsBtn.disabled = true;
+
+      try{
+        const result = await postJSON(`${apiBaseInput.value.trim()}/agent/mts`, { 
+          user_id: currentUser.user_id,
+          session_token: sessionToken
+        });
+        
+        // Display MTS score result
+        mtsContent.innerHTML = `
+          <p><strong>User:</strong> ${result.name || currentUser.user_id}</p>
+          <p><strong>MTS Score:</strong> <span class="score-highlight ${getScoreColor(result.mts_score, 'mts')}">${result.mts_score}</span></p>
+          <p><strong>Source:</strong> ${result.source}</p>
+          ${result.details ? `
+          <details>
+            <summary>Detailed Breakdown</summary>
+            <ul>
+              <li><strong>Behavioral Score (40% weight):</strong> ${result.details.behavioral?.score || 0}</li>
+              <li><strong>Cashflow Stability (30% weight):</strong> ${result.details.cashflow?.score || 0}</li>
+              <li><strong>Repayment Signals (20% weight):</strong> ${result.details.repayment?.score || 0}</li>
+              <li><strong>Positive Usage (10% weight):</strong> ${result.details.positive_usage?.score || 0}</li>
+            </ul>
+            ${result.source === 'computed' ? `
+            <details>
+              <summary>Sub-component Details</summary>
+              <h4>Behavioral Score Details:</h4>
+              <ul>
+                ${Object.entries(result.details.behavioral?.details || {}).map(([key, value]) => `<li>${key}: ${value}</li>`).join('')}
+              </ul>
+              <h4>Cashflow Stability Details:</h4>
+              <ul>
+                ${Object.entries(result.details.cashflow?.details || {}).map(([key, value]) => `<li>${key}: ${value}</li>`).join('')}
+              </ul>
+            </details>
+            ` : '<p>Score was provided in user data</p>'}
+          </details>
+          ` : ''}
+        `;
+        mtsResult.classList.remove('hidden');
+        
+        // Enable next button
+        creditScoreBtn.disabled = false;
+        updateStatus('MTS score calculated. Click "Calculate Credit Score" to continue.');
+      }catch(err){
+        showError(mtsContent, err);
+        mtsResult.classList.remove('hidden');
+        mtsBtn.disabled = false;
+        updateStatus('Failed to calculate MTS score: ' + (err.message || err));
+      }
+    });
+
+    // Credit Score Button Handler
+    creditScoreBtn.addEventListener('click', async ()=>{
+      if(!currentUser){ 
+        updateStatus('Please login first');
+        return; 
+      }
+      
+      updateStatus('Calculating credit score...');
+      creditScoreBtn.disabled = true;
+
+      try{
+        const result = await postJSON(`${apiBaseInput.value.trim()}/agent/credit_score`, { 
+          user_id: currentUser.user_id,
+          session_token: sessionToken
+        });
+        
+        // Display credit score result
+        creditScoreContent.innerHTML = `
+          <p><strong>User:</strong> ${result.name || currentUser.user_id}</p>
+          <p><strong>Credit Score:</strong> <span class="score-highlight ${getScoreColor(result.credit_score, 'credit')}">${result.credit_score}</span></p>
+          <p><strong>Note:</strong> This is a secondary metric. MTS Score is the primary financial health indicator.</p>
+          ${result.details ? `
+          <details>
+            <summary>Details</summary>
+            <ul>
+              <li>Transaction Count: ${result.details.n_tx}</li>
+              <li>Total Debits: ₹${result.details.total_debits?.toFixed(2)}</li>
+              <li>Total Credits: ₹${result.details.total_credits?.toFixed(2)}</li>
+              <li>Utilization Ratio: ${(result.details.utilization * 100).toFixed(2)}%</li>
+              <li>Large Transactions: ${result.details.large_tx_count}</li>
+              <li>Pending Transactions: ${result.details.pending_count}</li>
+            </ul>
+          </details>
+          ` : ''}
+        `;
+        creditScoreResult.classList.remove('hidden');
+        
+        // Enable next button
+        riskBtn.disabled = false;
+        updateStatus('Credit score calculated. Click "Assess Risk" to continue.');
+      }catch(err){
+        showError(creditScoreContent, err);
+        creditScoreResult.classList.remove('hidden');
+        creditScoreBtn.disabled = false;
+        updateStatus('Failed to calculate credit score: ' + (err.message || err));
+      }
+    });
+
+    // Risk Assessment Button Handler
+    riskBtn.addEventListener('click', async ()=>{
+      if(!currentUser){ 
+        updateStatus('Please login first');
+        return; 
+      }
+      
+      updateStatus('Assessing risk...');
+      riskBtn.disabled = true;
+
+      try{
+        const result = await postJSON(`${apiBaseInput.value.trim()}/agent/risk`, { 
+          user_id: currentUser.user_id,
+          session_token: sessionToken
+        });
+        
+        // Display risk assessment result
+        riskContent.innerHTML = `
+          <p><strong>User:</strong> ${result.name || currentUser.user_id}</p>
+          <p><strong>Primary Metric (MTS Score):</strong> <span class="${getScoreColor(result.mts_score, 'mts')}">${result.mts_score}</span></p>
+          <p><strong>Risk Level:</strong> <span style="font-size: 1.2em; font-weight: bold; color: ${result.risk.risk_level === 'LOW' ? 'green' : result.risk.risk_level === 'MEDIUM' ? 'orange' : 'red'}">${result.risk.risk_level}</span></p>
+          <p><strong>Notes:</strong> ${result.risk.notes}</p>
+        `;
+        riskResult.classList.remove('hidden');
+        
+        // Enable next button
+        loanBtn.disabled = false;
+        updateStatus('Risk assessed. Click "Get Loan Recommendation" to continue.');
+      }catch(err){
+        showError(riskContent, err);
+        riskResult.classList.remove('hidden');
+        riskBtn.disabled = false;
+        updateStatus('Failed to assess risk: ' + (err.message || err));
+      }
+    });
+
+    // Loan Recommendation Button Handler
+    loanBtn.addEventListener('click', async ()=>{
+      if(!currentUser){ 
+        updateStatus('Please login first');
+        return; 
+      }
+      
+      updateStatus('Getting loan recommendation...');
+      loanBtn.disabled = true;
+
+      try{
+        const result = await postJSON(`${apiBaseInput.value.trim()}/agent/loan`, { 
+          user_id: currentUser.user_id,
+          session_token: sessionToken
+        });
+        
+        // Display loan recommendation result
+        if (result.loan_recommendation.found) {
+          const loan = result.loan_recommendation.best;
+          loanContent.innerHTML = `
+            <p><strong>User:</strong> ${result.name || currentUser.user_id}</p>
+            <p><strong>Based on MTS Score:</strong> <span class="${getScoreColor(result.mts_score, 'mts')}">${result.mts_score}</span></p>
+            <p><strong>Recommended Loan:</strong></p>
+            <ul>
+              <li><strong>Principal Amount:</strong> ₹${loan.principal?.toFixed(2)}</li>
+              <li><strong>Interest Rate:</strong> ${loan.rate}%</li>
+              <li><strong>Tenure:</strong> ${loan.tenure} months</li>
+              <li><strong>Monthly EMI:</strong> ₹${loan.emi?.toFixed(2)}</li>
+              <li><strong>Effective Monthly Cost:</strong> ₹${loan.effective_monthly_cost?.toFixed(2)}</li>
+              <li><strong>Affordability Ratio:</strong> ${(loan.afford_ratio * 100).toFixed(2)}%</li>
+            </ul>
+            <p><strong>Reasons:</strong></p>
+            <ul>
+              ${result.loan_recommendation.reason_list.map(reason => `<li>${reason}</li>`).join('')}
+            </ul>
+          `;
+        } else {
+          loanContent.innerHTML = `
+            <p><strong>User:</strong> ${result.name || currentUser.user_id}</p>
+            <p><strong>Based on MTS Score:</strong> ${result.mts_score}</p>
+            <p><strong>No suitable loans found.</strong></p>
+            <p>Reason: ${result.loan_recommendation.reason}</p>
+          `;
+        }
+        loanResult.classList.remove('hidden');
+        
+        // Enable next buttons
+        notificationsBtn.disabled = false;
+        reportBtn.disabled = false;
+        updateStatus('Loan recommendation ready. Click "View Notifications" or "Generate Full Report" to continue.');
+      }catch(err){
+        showError(loanContent, err);
+        loanResult.classList.remove('hidden');
+        loanBtn.disabled = false;
+        updateStatus('Failed to get loan recommendation: ' + (err.message || err));
+      }
+    });
+
+    // Notifications Button Handler
+    notificationsBtn.addEventListener('click', async ()=>{
+      if(!currentUser){ 
+        updateStatus('Please login first');
+        return; 
+      }
+      
+      updateStatus('Fetching notifications...');
+      notificationsBtn.disabled = true;
+
+      try{
+        const notifications = await fetchNotifications(apiBaseInput.value.trim(), currentUser.user_id);
+        
+        // Display notifications
+        if (notifications && notifications.length > 0) {
+          let notificationsHtml = '<ul>';
+          notifications.forEach(notification => {
+            // Format timestamp
+            const date = new Date(notification.when_ts * 1000);
+            const formattedDate = date.toLocaleDateString() + ' ' + date.toLocaleTimeString();
+            
+            notificationsHtml += `
+              <li style="margin-bottom: 10px; padding: 10px; border-left: 3px solid #2196F3; background: #f0f8ff;">
+                <strong>${notification.kind.toUpperCase()}</strong>: ${notification.message}
+                <br><small>Due: ${formattedDate}</small>
+              </li>
+            `;
+          });
+          notificationsHtml += '</ul>';
+          
+          notificationsContent.innerHTML = `
+            <p><strong>User:</strong> ${currentUser.full_name || currentUser.user_id}</p>
+            ${notificationsHtml}
+          `;
+        } else {
+          notificationsContent.innerHTML = `
+            <p><strong>User:</strong> ${currentUser.full_name || currentUser.user_id}</p>
+            <p>No notifications at this time. Check back later for updates.</p>
+          `;
+        }
+        
+        notificationsResult.classList.remove('hidden');
+        updateStatus('Notifications retrieved successfully.');
+      }catch(err){
+        showError(notificationsContent, err);
+        notificationsResult.classList.remove('hidden');
+        notificationsBtn.disabled = false;
+        updateStatus('Failed to fetch notifications: ' + (err.message || err));
+      }
+    });
+
+    // Full Report Button Handler
+    reportBtn.addEventListener('click', async ()=>{
+      if(!currentUser){ 
+        updateStatus('Please login first');
+        return; 
+      }
+      
+      updateStatus('Generating full report...');
+      reportBtn.disabled = true;
+
+      try{
+        // First trigger full report generation
+        const scheduleResp = await postJSON(`${apiBaseInput.value.trim()}/process_user`, { 
+          user_id: currentUser.user_id 
+        });
+        updateStatus('Report scheduled. Waiting for completion...');
+        
+        // Poll for report
+        const start = Date.now();
+        const timeoutMs = 60 * 1000; // 60s timeout
+        const pollInterval = 2000;
+        let loaded = false;
+
+        while(Date.now() - start < timeoutMs){
+          try{
+            updateStatus('Polling for report...');
+            const report = await fetchReport(apiBaseInput.value.trim(), currentUser.user_id);
+            // If no error, we have the report
+            reportContent.innerHTML = `<pre>${JSON.stringify(report, null, 2)}</pre>`;
+            reportResult.classList.remove('hidden');
+            updateStatus('Complete report generated successfully!');
+            loaded = true;
+            break;
+          }catch(e){
+            // not ready yet, wait
+            updateStatus('Report not ready yet — polling...');
+            await new Promise(r => setTimeout(r, pollInterval));
+          }
+        }
+
+        if(!loaded){
+          throw new Error('Timed out waiting for report. Try again or check server logs.');
+        }
+      }catch(err){
+        showError(reportContent, err);
+        reportResult.classList.remove('hidden');
+        reportBtn.disabled = false;
+        updateStatus('Failed to generate report: ' + (err.message || err));
+      }
+    });
+
+    // Initialize
+    resetAnalysis();
+  </script>
+</body>
+</html>

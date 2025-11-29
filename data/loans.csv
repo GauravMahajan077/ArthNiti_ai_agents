@@ -1,0 +1,182 @@
+loan_id,lender,loan_type,amount_min,amount_max,annual_rate,tenure_months,min_score,fees
+HO001B,Bank of Baroda,Home Loan,500000,12500000,9.84,228,650,47000
+HO002B,Punjab National Bank,Home Loan,500000,25000000,10.6,180,700,22500
+HO003B,ICICI Bank,Home Loan,500000,12500000,11.87,216,650,31500
+HO004B,State Bank of India,Home Loan,500000,12500000,12.42,264,700,16000
+HO005B,ICICI Bank,Home Loan,500000,50000000,9.81,324,700,4000
+HO006B,State Bank of India,Home Loan,500000,25000000,11.83,228,750,4000
+HO007B,Punjab National Bank,Home Loan,500000,50000000,10.2,348,800,25500
+HO008B,Kotak Mahindra Bank,Home Loan,500000,12500000,8.92,120,800,14000
+HO009N,IndusInd Bank,Home Loan,500000,50000000,11.51,168,750,39000
+HO010N,Cholamandalam Investment,Home Loan,500000,50000000,8.54,192,650,19000
+HO011N,CAPITAL FIRST LIMITED,Home Loan,500000,25000000,10.15,228,800,25000
+HO012N,Tata Capital,Home Loan,500000,12500000,9.44,360,800,1500
+HO013N,IndusInd Bank,Home Loan,500000,25000000,10.04,312,800,30000
+HO014N,Muthoot Finance,Home Loan,500000,25000000,12.14,168,750,36500
+HO015M,Gram Seva Mandal,Home Loan,50000,500000,8.9,120,700,2400
+HO016M,Janalakshmi Financial Services,Home Loan,50000,500000,12.46,120,650,2100
+HO017M,Gram Seva Mandal,Home Loan,50000,500000,12.38,120,800,3400
+HO018M,Annapurna Micro Finance,Home Loan,50000,500000,11.45,120,700,1300
+HO019M,Sarvodaya Microfinance,Home Loan,50000,500000,12.0,120,650,3100
+HO020M,Gram Seva Mandal,Home Loan,50000,500000,12.02,120,700,3900
+HO021L,Community Loan Group - Mumbai,Home Loan,25000,200000,16.63,33,650,1800
+HO022L,Community Loan Group - Mumbai,Home Loan,25000,200000,14.73,30,700,5700
+HO023L,Village Cooperative Society,Home Loan,25000,200000,16.97,33,500,8000
+HO024L,Local Money Lender - Rajesh,Home Loan,25000,200000,9.15,36,550,8700
+HO025L,Local Gold Merchant - Ahmed,Home Loan,25000,200000,13.41,30,750,1600
+PE026B,Bank of Baroda,Personal Loan,50000,1500000,11.85,12,500,3000
+PE027B,ICICI Bank,Personal Loan,50000,375000,19.17,48,700,22000
+PE028B,Bank of India,Personal Loan,50000,375000,13.24,60,600,23500
+PE029B,Canara Bank,Personal Loan,50000,750000,21.95,48,550,16000
+PE030B,State Bank of India,Personal Loan,50000,1500000,20.64,60,300,1000
+PE031B,State Bank of India,Personal Loan,50000,375000,20.31,48,550,8000
+PE032B,HDFC Bank,Personal Loan,50000,1500000,17.23,24,550,20500
+PE033B,Bank of Baroda,Personal Loan,50000,375000,13.79,24,700,23500
+PE034N,Tata Capital,Personal Loan,50000,1500000,12.19,60,550,11000
+PE035N,Muthoot Finance,Personal Loan,50000,750000,21.93,48,700,13000
+PE036N,Reliance Commercial Finance,Personal Loan,50000,375000,21.44,12,600,6000
+PE037N,Reliance Commercial Finance,Personal Loan,50000,375000,11.34,48,450,8000
+PE038N,Mahindra Finance,Personal Loan,50000,375000,16.07,24,650,9000
+PE039N,IndusInd Bank,Personal Loan,50000,750000,15.07,24,650,23500
+PE040M,Sarvodaya Microfinance,Personal Loan,5000,300000,12.61,30,300,2100
+PE041M,Ujjivan Financial Services,Personal Loan,5000,300000,19.25,54,350,300
+PE042M,Bandhan Financial Services,Personal Loan,5000,300000,13.19,60,200,1300
+PE043M,Sarvodaya Microfinance,Personal Loan,5000,300000,13.98,36,350,3900
+PE044M,Annapurna Micro Finance,Personal Loan,5000,300000,23.28,60,400,2100
+PE045M,Bandhan Financial Services,Personal Loan,5000,300000,12.01,36,550,4800
+PE046L,Local Money Lender - Rajesh,Personal Loan,2500,150000,12.37,18,150,2500
+PE047L,Village Cooperative Society,Personal Loan,2500,150000,17.04,12,700,6100
+PE048L,Community Loan Group - Mumbai,Personal Loan,2500,150000,13.48,30,150,6200
+PE049L,Community Loan Group - Mumbai,Personal Loan,2500,150000,12.62,6,700,7400
+PE050L,Community Loan Group - Mumbai,Personal Loan,2500,150000,25.45,9,300,700
+ED051B,Canara Bank,Education Loan,100000,1250000,12.04,240,750,6000
+ED052B,Canara Bank,Education Loan,100000,2500000,14.57,132,550,13000
+ED053B,HDFC Bank,Education Loan,100000,2500000,12.57,84,550,1000
+ED054B,Canara Bank,Education Loan,100000,1250000,11.73,168,600,14500
+ED055B,State Bank of India,Education Loan,100000,1250000,15.18,120,700,15000
+ED056B,ICICI Bank,Education Loan,100000,1250000,10.5,192,650,10000
+ED057B,ICICI Bank,Education Loan,100000,2500000,13.88,240,750,15000
+ED058B,Union Bank of India,Education Loan,100000,5000000,10.22,108,700,8500
+ED059N,L&T Finance,Education Loan,100000,5000000,12.55,72,650,9000
+ED060N,Bajaj Finance,Education Loan,100000,2500000,11.97,204,500,9500
+ED061N,Bajaj Finance,Education Loan,100000,5000000,9.93,168,600,11500
+ED062N,Reliance Commercial Finance,Education Loan,100000,1250000,10.61,156,750,10000
+ED063N,Mahindra Finance,Education Loan,100000,2500000,11.67,144,700,13500
+ED064N,L&T Finance,Education Loan,100000,2500000,13.47,240,750,5500
+ED065M,Sarvodaya Microfinance,Education Loan,10000,500000,13.38,60,750,700
+ED066M,Ujjivan Financial Services,Education Loan,10000,500000,10.14,60,700,1700
+ED067M,Bandhan Financial Services,Education Loan,10000,500000,14.37,60,400,1100
+ED068M,Annapurna Micro Finance,Education Loan,10000,500000,10.69,60,750,1100
+ED069M,Self Employed Women's Association (SEWA),Education Loan,10000,500000,13.38,60,700,4100
+ED070M,Grameen Koota Financial Services,Education Loan,10000,500000,11.97,60,550,5000
+ED071L,Cooperative Credit Society - Delhi,Education Loan,5000,200000,13.32,30,550,3400
+ED072L,Cooperative Credit Society - Delhi,Education Loan,5000,200000,15.69,24,300,3700
+ED073L,Temple Trust Loan Facility,Education Loan,5000,200000,11.42,15,550,6400
+ED074L,Local Gold Merchant - Ahmed,Education Loan,5000,200000,12.91,15,700,2400
+ED075L,Local Money Lender - Rajesh,Education Loan,5000,200000,18.15,30,750,4500
+BU076B,Canara Bank,Business Loan,200000,5000000,14.08,12,700,61000
+BU077B,Kotak Mahindra Bank,Business Loan,200000,5000000,14.79,108,750,12500
+BU078B,Axis Bank,Business Loan,200000,5000000,21.59,72,750,8500
+BU079B,Kotak Mahindra Bank,Business Loan,200000,20000000,15.05,48,650,24000
+BU080B,State Bank of India,Business Loan,200000,5000000,19.8,60,550,49000
+BU081B,ICICI Bank,Business Loan,200000,10000000,19.1,72,450,40000
+BU082B,HDFC Bank,Business Loan,200000,20000000,18.35,72,450,73000
+BU083B,Kotak Mahindra Bank,Business Loan,200000,5000000,16.96,72,500,65500
+BU084N,Shriram Transport Finance,Business Loan,200000,5000000,12.79,108,450,37000
+BU085N,Tata Capital,Business Loan,200000,20000000,13.24,36,500,2000
+BU086N,Bajaj Finance,Business Loan,200000,10000000,21.33,24,550,90500
+BU087N,Muthoot Finance,Business Loan,200000,20000000,21.56,120,600,74500
+BU088N,Cholamandalam Investment,Business Loan,200000,5000000,16.3,12,450,80000
+BU089N,CAPITAL FIRST LIMITED,Business Loan,200000,5000000,18.19,108,550,41000
+BU090M,Grameen Koota Financial Services,Business Loan,20000,500000,20.19,48,650,4100
+BU091M,Ujjivan Financial Services,Business Loan,20000,500000,14.7,36,550,500
+BU092M,Annapurna Micro Finance,Business Loan,20000,500000,16.02,24,750,4000
+BU093M,Gram Seva Mandal,Business Loan,20000,500000,19.9,18,450,3800
+BU094M,Sarvodaya Microfinance,Business Loan,20000,500000,16.2,24,350,2500
+BU095M,Bachhat GAT,Business Loan,20000,500000,12.35,12,450,3700
+BU096L,Local Money Lender - Rajesh,Business Loan,10000,200000,21.37,12,250,8700
+BU097L,Cooperative Credit Society - Delhi,Business Loan,10000,200000,24.15,27,600,2300
+BU098L,Local Business Association Fund,Business Loan,10000,200000,25.87,21,450,7600
+BU099L,Local Money Lender - Rajesh,Business Loan,10000,200000,23.44,9,350,3700
+BU100L,Village Cooperative Society,Business Loan,10000,200000,22.06,9,600,1800
+GO101B,ICICI Bank,Gold Loan,25000,1000000,12.87,30,650,0
+GO102B,HDFC Bank,Gold Loan,25000,500000,15.11,54,750,3000
+GO103B,Canara Bank,Gold Loan,25000,2000000,11.91,30,450,1000
+GO104B,HDFC Bank,Gold Loan,25000,500000,15.56,54,300,5000
+GO105B,State Bank of India,Gold Loan,25000,2000000,17.9,42,650,1000
+GO106B,Punjab National Bank,Gold Loan,25000,500000,13.59,18,400,2000
+GO107B,ICICI Bank,Gold Loan,25000,2000000,15.4,42,800,1000
+GO108B,Bank of Baroda,Gold Loan,25000,2000000,15.68,18,450,4500
+GO109N,CAPITAL FIRST LIMITED,Gold Loan,25000,500000,15.43,42,800,4000
+GO110N,IndusInd Bank,Gold Loan,25000,2000000,14.72,30,300,5000
+GO111N,Cholamandalam Investment,Gold Loan,25000,1000000,12.07,42,400,4500
+GO112N,CAPITAL FIRST LIMITED,Gold Loan,25000,1000000,10.57,54,550,3500
+GO113N,Tata Capital,Gold Loan,25000,500000,11.59,42,350,4000
+GO114N,Aditya Birla Finance,Gold Loan,25000,1000000,14.2,30,550,0
+GO115M,Grameen Koota Financial Services,Gold Loan,2500,400000,14.56,36,250,4900
+GO116M,Self Employed Women's Association (SEWA),Gold Loan,2500,400000,10.48,42,300,4200
+GO117M,Ujjivan Financial Services,Gold Loan,2500,400000,16.22,24,400,700
+GO118M,SKS Microfinance,Gold Loan,2500,400000,15.8,48,400,100
+GO119M,Bandhan Financial Services,Gold Loan,2500,400000,11.0,6,600,1900
+GO120M,Bachhat GAT,Gold Loan,2500,400000,16.52,42,700,2300
+GO121L,Gramin Bank Branch,Gold Loan,1250,200000,18.9,4,550,3700
+GO122L,Village Cooperative Society,Gold Loan,1250,200000,18.94,25,350,2300
+GO123L,Community Loan Group - Mumbai,Gold Loan,1250,200000,19.64,10,150,4500
+GO124L,Local Money Lender - Rajesh,Gold Loan,1250,200000,19.11,19,500,800
+GO125L,Local Business Association Fund,Gold Loan,1250,200000,13.44,13,100,600
+VE126B,Punjab National Bank,Vehicle Loan,100000,1250000,11.11,48,750,8000
+VE127B,Axis Bank,Vehicle Loan,100000,2500000,12.15,36,500,17000
+VE128B,HDFC Bank,Vehicle Loan,100000,1250000,9.07,24,500,0
+VE129B,Canara Bank,Vehicle Loan,100000,5000000,8.81,48,600,13000
+VE130B,Bank of Baroda,Vehicle Loan,100000,2500000,12.27,12,500,18000
+VE131B,HDFC Bank,Vehicle Loan,100000,1250000,14.88,60,500,14500
+VE132B,Punjab National Bank,Vehicle Loan,100000,2500000,12.57,36,600,9500
+VE133B,Axis Bank,Vehicle Loan,100000,5000000,10.2,60,550,9000
+VE134N,Reliance Commercial Finance,Vehicle Loan,100000,1250000,8.51,60,800,9000
+VE135N,Shriram Transport Finance,Vehicle Loan,100000,1250000,11.46,12,600,0
+VE136N,L&T Finance,Vehicle Loan,100000,2500000,9.57,24,750,15000
+VE137N,CAPITAL FIRST LIMITED,Vehicle Loan,100000,1250000,9.25,84,800,500
+VE138N,Reliance Commercial Finance,Vehicle Loan,100000,5000000,9.49,48,600,19000
+VE139N,Aditya Birla Finance,Vehicle Loan,100000,5000000,13.44,84,600,2500
+VE140M,SKS Microfinance,Vehicle Loan,10000,500000,9.93,24,550,4900
+VE141M,Sarvodaya Microfinance,Vehicle Loan,10000,500000,14.92,30,800,600
+VE142M,Sarvodaya Microfinance,Vehicle Loan,10000,500000,14.41,36,600,2500
+VE143M,Gram Seva Mandal,Vehicle Loan,10000,500000,11.76,60,550,2800
+VE144M,Grameen Koota Financial Services,Vehicle Loan,10000,500000,14.52,18,800,2300
+VE145M,Ujjivan Financial Services,Vehicle Loan,10000,500000,14.7,18,550,2000
+VE146L,Cooperative Credit Society - Delhi,Vehicle Loan,5000,200000,11.22,3,550,5900
+VE147L,Local Gold Merchant - Ahmed,Vehicle Loan,5000,200000,9.94,12,650,5800
+VE148L,Local Business Association Fund,Vehicle Loan,5000,200000,12.73,3,800,0
+VE149L,Village Cooperative Society,Vehicle Loan,5000,200000,14.64,18,700,8300
+VE150L,Local Gold Merchant - Ahmed,Vehicle Loan,5000,200000,12.3,21,650,2000
+MI151B,Axis Bank,Micro Credit,5000,50000,21.54,3,600,500
+MI152B,State Bank of India,Micro Credit,5000,50000,20.01,15,600,0
+MI153B,Kotak Mahindra Bank,Micro Credit,5000,100000,18.58,15,350,1500
+MI154B,ICICI Bank,Micro Credit,5000,25000,24.71,15,550,1000
+MI155B,Kotak Mahindra Bank,Micro Credit,5000,25000,24.86,3,300,2000
+MI156B,Kotak Mahindra Bank,Micro Credit,5000,50000,19.14,15,550,1500
+MI157B,Bank of India,Micro Credit,5000,100000,15.45,3,400,500
+MI158B,Kotak Mahindra Bank,Micro Credit,5000,50000,18.78,3,350,1500
+MI159N,Tata Capital,Micro Credit,5000,100000,20.23,3,600,1500
+MI160N,Muthoot Finance,Micro Credit,5000,25000,20.41,15,400,0
+MI161N,Bajaj Finance,Micro Credit,5000,50000,26.76,15,400,1500
+MI162N,L&T Finance,Micro Credit,5000,100000,26.65,3,450,1500
+MI163N,L&T Finance,Micro Credit,5000,100000,25.69,3,550,500
+MI164N,Muthoot Finance,Micro Credit,5000,50000,17.86,15,500,1500
+MI165M,Ujjivan Financial Services,Micro Credit,500,20000,25.8,3,600,1000
+MI166M,Janalakshmi Financial Services,Micro Credit,500,20000,19.85,15,300,500
+MI167M,Bandhan Financial Services,Micro Credit,500,20000,28.63,9,550,1700
+MI168M,Self Employed Women's Association (SEWA),Micro Credit,500,20000,24.31,15,450,1600
+MI169M,Self Employed Women's Association (SEWA),Micro Credit,500,20000,26.4,3,500,1300
+MI170M,Grameen Koota Financial Services,Micro Credit,500,20000,24.82,21,400,1000
+MI171L,Gramin Bank Branch,Micro Credit,250,10000,17.97,10,450,1400
+MI172L,Local Gold Merchant - Ahmed,Micro Credit,250,10000,27.94,1,150,200
+MI173L,Community Loan Group - Mumbai,Micro Credit,250,10000,27.18,7,100,400
+MI174L,Local Gold Merchant - Ahmed,Micro Credit,250,10000,26.43,4,500,900
+MI175L,Gramin Bank Branch,Micro Credit,250,10000,27.62,10,100,1100
+EM176B,HDFC Bank,Emergency Personal Loan,10000,200000,18.5,12,400,1000
+EM177M,Gram Seva Mandal,Emergency Micro Loan,5000,50000,22.0,6,300,200
+FL178B,ICICI Bank,Festival Advance,25000,500000,12.0,12,500,2000
+FL179L,Local Money Lender - Rajesh,Festival Loan,10000,100000,25.0,6,300,500
+AL180B,State Bank of India,Agriculture Loan,50000,2000000,7.0,60,400,0
+AL181M,Bachhat GAT,Farmers Credit,10000,200000,14.0,24,300,100

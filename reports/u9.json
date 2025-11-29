@@ -1,0 +1,284 @@
+{
+  "user_id": "u9",
+  "name": "User9",
+  "email": "user9@example.com",
+  "monthly_income": 21549.0,
+  "credit_score": 392,
+  "credit_score_details": {
+    "n_tx": 7,
+    "total_debits": 53546.0,
+    "total_credits": 21277.0,
+    "utilization": 2.5166141843304977,
+    "large_tx_count": 0,
+    "pending_count": 1,
+    "estimated_monthly_debt": 55914.0,
+    "affordability_ratio": 2.5947375748294585
+  },
+  "risk": {
+    "risk_level": "HIGH",
+    "notes": "Low credit score. 1 pending/failed transactions."
+  },
+  "improvement_suggestions": [],
+  "selected_loan": {
+    "found": true,
+    "best": {
+      "loan_id": "L97",
+      "bank": "BankB",
+      "product": "Personal Loan",
+      "principal": 53546.0,
+      "rate": 7.88,
+      "tenure": 120,
+      "fees": 500.0,
+      "emi": 646.27,
+      "effective_monthly_cost": 650.44,
+      "afford_ratio": 0.03,
+      "min_score": 300,
+      "score_rank": 666.2
+    },
+    "reason_list": [
+      "Lowest effective monthly cost (650.44).",
+      "Monthly cost comfortably fits user's income."
+    ],
+    "need_estimate": 53546,
+    "candidates": [
+      {
+        "loan_id": "L97",
+        "bank": "BankB",
+        "product": "Personal Loan",
+        "principal": 53546.0,
+        "rate": 7.88,
+        "tenure": 120,
+        "fees": 500.0,
+        "emi": 646.27,
+        "effective_monthly_cost": 650.44,
+        "afford_ratio": 0.03,
+        "min_score": 300,
+        "score_rank": 666.2
+      },
+      {
+        "loan_id": "L49",
+        "bank": "BankB",
+        "product": "Personal Loan",
+        "principal": 53546.0,
+        "rate": 9.02,
+        "tenure": 120,
+        "fees": 0.0,
+        "emi": 678.88,
+        "effective_monthly_cost": 678.88,
+        "afford_ratio": 0.032,
+        "min_score": 300,
+        "score_rank": 696.92
+      },
+      {
+        "loan_id": "L83",
+        "bank": "BankA",
+        "product": "Personal Loan",
+        "principal": 53546.0,
+        "rate": 9.07,
+        "tenure": 120,
+        "fees": 500.0,
+        "emi": 680.33,
+        "effective_monthly_cost": 684.49,
+        "afford_ratio": 0.032,
+        "min_score": 300,
+        "score_rank": 702.63
+      },
+      {
+        "loan_id": "L82",
+        "bank": "BankA",
+        "product": "Personal Loan",
+        "principal": 53546.0,
+        "rate": 14.58,
+        "tenure": 120,
+        "fees": 1000.0,
+        "emi": 850.16,
+        "effective_monthly_cost": 858.5,
+        "afford_ratio": 0.04,
+        "min_score": 300,
+        "score_rank": 887.66
+      },
+      {
+        "loan_id": "L59",
+        "bank": "BankA",
+        "product": "Salary Advance",
+        "principal": 53546.0,
+        "rate": 14.97,
+        "tenure": 120,
+        "fees": 2000.0,
+        "emi": 862.9,
+        "effective_monthly_cost": 879.57,
+        "afford_ratio": 0.041,
+        "min_score": 300,
+        "score_rank": 909.5100000000001
+      },
+      {
+        "loan_id": "L72",
+        "bank": "BankB",
+        "product": "Personal Loan",
+        "principal": 53546.0,
+        "rate": 10.84,
+        "tenure": 60,
+        "fees": 0.0,
+        "emi": 1159.95,
+        "effective_monthly_cost": 1159.95,
+        "afford_ratio": 0.054,
+        "min_score": 300,
+        "score_rank": 1181.63
+      },
+      {
+        "loan_id": "L65",
+        "bank": "BankA",
+        "product": "Salary Advance",
+        "principal": 53546.0,
+        "rate": 10.98,
+        "tenure": 60,
+        "fees": 0.0,
+        "emi": 1163.69,
+        "effective_monthly_cost": 1163.69,
+        "afford_ratio": 0.054,
+        "min_score": 300,
+        "score_rank": 1185.65
+      },
+      {
+        "loan_id": "L90",
+        "bank": "BankB",
+        "product": "Personal Loan",
+        "principal": 53546.0,
+        "rate": 13.2,
+        "tenure": 60,
+        "fees": 1000.0,
+        "emi": 1223.83,
+        "effective_monthly_cost": 1240.49,
+        "afford_ratio": 0.058,
+        "min_score": 300,
+        "score_rank": 1266.89
+      },
+      {
+        "loan_id": "L94",
+        "bank": "BankB",
+        "product": "Auto Loan",
+        "principal": 53546.0,
+        "rate": 13.47,
+        "tenure": 60,
+        "fees": 2000.0,
+        "emi": 1231.26,
+        "effective_monthly_cost": 1264.59,
+        "afford_ratio": 0.059,
+        "min_score": 300,
+        "score_rank": 1291.53
+      },
+      {
+        "loan_id": "L92",
+        "bank": "BankB",
+        "product": "Auto Loan",
+        "principal": 53546.0,
+        "rate": 15.35,
+        "tenure": 60,
+        "fees": 1000.0,
+        "emi": 1283.71,
+        "effective_monthly_cost": 1300.38,
+        "afford_ratio": 0.06,
+        "min_score": 300,
+        "score_rank": 1331.0800000000002
+      },
+      {
+        "loan_id": "L17",
+        "bank": "BankB",
+        "product": "Home Loan",
+        "principal": 53546.0,
+        "rate": 14.61,
+        "tenure": 36,
+        "fees": 5000.0,
+        "emi": 1845.98,
+        "effective_monthly_cost": 1984.87,
+        "afford_ratio": 0.092,
+        "min_score": 300,
+        "score_rank": 2014.09
+      },
+      {
+        "loan_id": "L86",
+        "bank": "BankA",
+        "product": "Home Loan",
+        "principal": 53546.0,
+        "rate": 10.62,
+        "tenure": 12,
+        "fees": 2000.0,
+        "emi": 4723.0,
+        "effective_monthly_cost": 4889.67,
+        "afford_ratio": 0.227,
+        "min_score": 300,
+        "score_rank": 4910.91
+      },
+      {
+        "loan_id": "L36",
+        "bank": "BankB",
+        "product": "Personal Loan",
+        "principal": 53546.0,
+        "rate": 8.04,
+        "tenure": 12,
+        "fees": 5000.0,
+        "emi": 4658.87,
+        "effective_monthly_cost": 5075.54,
+        "afford_ratio": 0.236,
+        "min_score": 300,
+        "score_rank": 5091.62
+      }
+    ]
+  },
+  "reminders": [
+    {
+      "id": "f2df970c-1c78-4aa0-b775-c6e2747d7121",
+      "user_id": "u9",
+      "kind": "pending_tx",
+      "when_ts": 1764461487,
+      "message": "Pending transaction: card-payment amount 13459.0. Please verify.",
+      "created_at": 1764375087
+    },
+    {
+      "id": "e289ef35-da63-4ab9-b9e3-25ff158c2321",
+      "user_id": "u9",
+      "kind": "emi",
+      "when_ts": 1764979887,
+      "message": "Upcoming EMI/payment: card-payment amount -12913.0. Ensure funds.",
+      "created_at": 1764375087
+    },
+    {
+      "id": "60bc50d3-aa7f-4f9a-9a29-69e81bcbe577",
+      "user_id": "u9",
+      "kind": "emi",
+      "when_ts": 1764979887,
+      "message": "Upcoming EMI/payment: card-payment amount -19949.0. Ensure funds.",
+      "created_at": 1764375087
+    },
+    {
+      "id": "c1a59d4b-5c4a-494d-910b-ed849be93749",
+      "user_id": "u9",
+      "kind": "emi",
+      "when_ts": 1764979887,
+      "message": "Upcoming EMI/payment: emi-homebank amount -9593.0. Ensure funds.",
+      "created_at": 1764375087
+    },
+    {
+      "id": "16a3bbc1-cdda-4fe0-b03a-59522b259b4c",
+      "user_id": "u9",
+      "kind": "emi",
+      "when_ts": 1764979887,
+      "message": "Upcoming EMI/payment: card-payment amount 13459.0. Ensure funds.",
+      "created_at": 1764375087
+    },
+    {
+      "id": "cc9adc50-3f03-489b-91f0-7246998440d7",
+      "user_id": "u9",
+      "kind": "risk_action",
+      "when_ts": 1764547887,
+      "message": "Risk mitigation: follow credit improvement steps and enable auto-pay / reminders.",
+      "created_at": 1764375087
+    }
+  ],
+  "stats": {
+    "transaction_count": 7,
+    "total_debits": 53546.0,
+    "total_credits": 21277.0
+  },
+  "generated_at": 1764375087.8365793
+}

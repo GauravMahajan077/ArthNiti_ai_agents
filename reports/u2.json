@@ -1,0 +1,234 @@
+{
+  "user_id": "u2",
+  "name": "User2",
+  "email": "user2@example.com",
+  "monthly_income": 45550.0,
+  "credit_score": 495,
+  "credit_score_details": {
+    "n_tx": 5,
+    "total_debits": 0.0,
+    "total_credits": 40147.0,
+    "utilization": 0.0,
+    "large_tx_count": 0,
+    "pending_count": 2,
+    "estimated_monthly_debt": 24852.0,
+    "affordability_ratio": 0.5455982436882547
+  },
+  "risk": {
+    "risk_level": "HIGH",
+    "notes": "Low credit score. 2 pending/failed transactions."
+  },
+  "improvement_suggestions": [],
+  "selected_loan": {
+    "found": true,
+    "best": {
+      "loan_id": "f5f6b44e-ad9b-4915-a748-1cbe17baf2af",
+      "bank": null,
+      "product": null,
+      "principal": 60000.0,
+      "rate": 999.0,
+      "tenure": 12,
+      "fees": 0.0,
+      "emi": 49984.86,
+      "effective_monthly_cost": 49984.86,
+      "afford_ratio": 1.097,
+      "min_score": 0,
+      "score_rank": 52982.86
+    },
+    "reason_list": [
+      "Lowest effective monthly cost (49984.86).",
+      "User should verify affordability."
+    ],
+    "need_estimate": 60000,
+    "candidates": [
+      {
+        "loan_id": "f5f6b44e-ad9b-4915-a748-1cbe17baf2af",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "f782107f-d70e-4f97-ab32-690750f897b6",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "7e0fd074-6d8f-4d65-b4e1-c8373027c7aa",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "83e8791a-34ca-489d-af4c-730d1250632b",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "607a51f0-ff94-40e7-9b22-7ad85ba7a067",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "e4d878ef-07f5-4d18-a4cf-d91e3de8c821",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "0fe23bb8-9fe5-490e-965e-b24dc946f752",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "3cf60884-4c36-4a4c-8270-b74991843eaf",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "2265a5db-15d9-45f9-9506-0277deb6efd1",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      },
+      {
+        "loan_id": "b2ed061d-9c36-4a75-8cd1-d0ad874e1e8c",
+        "bank": null,
+        "product": null,
+        "principal": 60000.0,
+        "rate": 999.0,
+        "tenure": 12,
+        "fees": 0.0,
+        "emi": 49984.86,
+        "effective_monthly_cost": 49984.86,
+        "afford_ratio": 1.097,
+        "min_score": 0,
+        "score_rank": 52982.86
+      }
+    ]
+  },
+  "reminders": [
+    {
+      "id": "01129fbe-7145-4f43-8a04-86e901cac9f5",
+      "user_id": "u2",
+      "kind": "pending_tx",
+      "when_ts": 1764462399,
+      "message": "Pending transaction: card-payment amount 9417.0. Please verify.",
+      "created_at": 1764375999
+    },
+    {
+      "id": "94101e58-f47c-421b-9d5f-97a1b43be464",
+      "user_id": "u2",
+      "kind": "pending_tx",
+      "when_ts": 1764462399,
+      "message": "Pending transaction: salary amount 3126.0. Please verify.",
+      "created_at": 1764375999
+    },
+    {
+      "id": "32341a7c-f252-4094-8406-a4d884155ba9",
+      "user_id": "u2",
+      "kind": "emi",
+      "when_ts": 1764980799,
+      "message": "Upcoming EMI/payment: card-payment amount 9417.0. Ensure funds.",
+      "created_at": 1764375999
+    },
+    {
+      "id": "81aaab83-5e7f-4e9d-ab4b-b7c1f773e322",
+      "user_id": "u2",
+      "kind": "emi",
+      "when_ts": 1764980799,
+      "message": "Upcoming EMI/payment: emi-homebank amount 15435.0. Ensure funds.",
+      "created_at": 1764375999
+    },
+    {
+      "id": "e8bf99ff-0619-49d5-b9ef-1ab3ee9b3434",
+      "user_id": "u2",
+      "kind": "risk_action",
+      "when_ts": 1764548799,
+      "message": "Risk mitigation: follow credit improvement steps and enable auto-pay / reminders.",
+      "created_at": 1764375999
+    }
+  ],
+  "stats": {
+    "transaction_count": 5,
+    "total_debits": 0.0,
+    "total_credits": 40147.0
+  },
+  "generated_at": 1764375999.396946
+}
